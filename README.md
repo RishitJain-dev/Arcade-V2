@@ -13,6 +13,16 @@ A RP2040 based handheld PCB console
 - reset/boot btns
 - 1.9in colour screen
 
+## Fabrication
+
+You should get it assembled via JLCPCB, they offer the cheapest prices atm and since the board is single sided, it should be decently cheap.
+
+The gerber, BOM and CPL are included in the fabrication folder
+
+## How to play?
+
+Its been designed for you to flash your own firmware to it. a test firmware is included, but you should code your own games. alternatively you cna flash it via the sprig firmware, find it on thr hack club repositery
+
 ## How it was made
 
 ### PCB
